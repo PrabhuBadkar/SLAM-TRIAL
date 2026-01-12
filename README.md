@@ -51,6 +51,14 @@ Full breakdown lives in `SLAM_MASTER_PLAN_V2.md`.
 - Keep modules focused; prefer small, composable functions.
 - Write tests as you add functionality (see `tests/` directory layout).
 
+## Week 0 Recap ✅
+| Outcome | Notes |
+|---------|-------|
+| Repo initialized | Project skeleton + `git init` with clean history |
+| Dependencies managed | `requirements.txt` locked + `scripts/set_env.sh` for uv/venv setup |
+| Environment hurdle | `open3d` lacked Py3.12 wheels; resolved by adjusting version constraint |
+| Documentation started | Friendly `README.md` + plan (`SLAM_MASTER_PLAN_V2.md`) kept locally |
+
 ## Next Steps
 - Populate module stubs under `slam_modules/`.
 - Start with dataset loaders + feature pipelines.
